@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.83",
+        "--browser", "chrome",
+        "--user-data-dir", "data/browser-profile",
+        "--output-dir", "data/browser-output",
+        "--viewport-size", "1366x900"
+      ]
+    }
+  }
+}

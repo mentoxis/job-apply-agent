@@ -1,0 +1,12 @@
+{
+  "name": "job-apply-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude Code agent that applies to jobs on any site using your resume and saved answers",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/",
+    "doctor": "node scripts/jobctl.mjs doctor"
+  }
+}

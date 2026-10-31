@@ -1,0 +1,23 @@
+{
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "allow": [
+      "mcp__playwright",
+      "Bash(node scripts/jobctl.mjs:*)",
+      "Bash(node scripts/render-pdf.mjs:*)",
+      "Read",
+      "Glob",
+      "Grep",
+      "Write(data/**)",
+      "Edit(data/**)",
+      "WebSearch",
+      "WebFetch",
+      "Task"
+    ],
+    "deny": [
+      "Read(data/browser-profile/**)",
+      "Read(.env)",
+      "Read(**/.env)"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+# Everything personal lives here: profile, answers, resumes, history, browser logins.
+data/
+job/*
+!job/README.md
+.claude/settings.local.json
+node_modules/
+.DS_Store
